@@ -1,0 +1,9 @@
+torch
+transformers
+sentence-transformers
+faiss-cpu
+fastapi
+uvicorn
+pydantic
+gradio
+pytest
