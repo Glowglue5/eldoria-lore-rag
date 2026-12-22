@@ -1,0 +1,175 @@
+1. Inhabitants and Factions
+
+The world of Eldoria is populated by four primary sentient races, each possessing distinct cultural traits and innate abilities. Humans are adaptable builders and diplomats who dominate the central plains; High Elves are long-lived scholars and arcane practitioners dwelling in ancient forest enclaves; Mountain Dwarves are master smiths and engineers renowned for their subterranean fortresses; and Ironhide Orcs are a proud, nomadic warrior society organized into rival clans that value honor and physical strength above all else.
+
+2. The Realm and Geography
+
+The game takes place across the fractured continent of Aethelgard, a diverse landmass divided into five distinct regions. The Sunspire Heartland features rolling farmlands and fortified trade cities; the Whispering Weald is a dense, bioluminescent forest shrouded in magical mist; the Cinderpeak Mountains are a volcanic range rich in rare ores; the Shattered Coast consists of treacherous archipelagos controlled by merchant guilds; and the Ashlands are a barren, storm-lashed wasteland corrupted by ancient dark magic.
+
+3. Character Purpose and Main Objective
+
+You play as a newly awakened "Aether-Bound," a rare individual capable of absorbing and stabilizing unstable magical rifts called Tear-Gates. Your primary purpose is to travel across Aethelgard to seal these spreading rifts before they consume the continent, while uniting the fractured races against the Obsidian Concordat—a secretive cult attempting to harness the Tear-Gates to resurrect a banished primordial deity.
+
+4. Currency
+
+Trade across the realm relies on a tiered metallic currency system consisting of Bronze Bits, Silver Crowns, and Gold Sovereigns, alongside rare Aether Shards used exclusively by mages and black-market brokers.
+
+5. Magic System and Combat Mechanics
+
+Magic in Aethelgard is governed by the Law of Resonance, requiring casters to channel energy through inscribed runestones rather than casting freely from memory. Combat blends real-time melee action with tactical rune-weaving, allowing players to combine elemental stances (Fire, Frost, Storm, and Earth) with weapon skills to trigger devastating environmental chain reactions against armored enemies and colossal beasts.
+
+6. Governance, Laws, and Guilds
+
+Political power is decentralized among regional city-states and three major neutral guilds that operate above national borders. The Iron Vanguard enforces mercenary contracts and monster bounties; the Arcane Conclave regulates the sale and study of forbidden magic; and the Merchant Syndicate controls maritime trade routes, tax tariffs, and banking vaults, meaning a player's reputation with each faction directly alters item prices, quest availability, and safe passage through guarded territories.
+
+7. Resources
+
+Players gather raw crafting resources—such as Starlight Iron, Elderwood Timber, and Dragon’s Breath Herbs—which are refined at guild workshops to forge weapons, brew potions, and upgrade stronghold defenses.
+
+8. Human Kingdoms of the Central Plains
+
+The Human realms of the Sunspire Heartland are organized into walled city-states ruled by elected councils and noble houses. Renowned for their architectural engineering, road networks, and diplomatic treaties, Human cities serve as the primary crossroads where caravans from all four races gather to trade goods, exchange news, and recruit adventurers.
+
+9. High Elf Enclaves of the Whispering Weald
+
+High Elves inhabit elevated arboreal cities woven into the ancient canopies of the Whispering Weald, hidden behind layers of illusion and natural mist. Living for centuries, High Elven scholars dedicate their lives to preserving pre-fracture history, cataloging runic harmonics, and guarding ancient leyline nexuses from reckless exploitation.
+
+10. Mountain Dwarf Strongholds of Cinderpeak
+
+Deep beneath the volcanic ridges of the Cinderpeak Mountains, Mountain Dwarves maintain vast subterranean citadels powered by geothermal vents and magma-forges. Organized into hereditary craft-guilds, Dwarven engineers guard the secrets of high-temperature smelting, seismic stonework, and runic armor plating.
+
+11. Ironhide Orc Clans of the Border Steppes
+
+The Ironhide Orcs travel across the rugged borderlands and rocky steppes in mobile war-camps led by Warchiefs chosen through trials of combat and leadership. Though rival clans frequently clash over hunting grounds and ancestral banners, all Ironhide Orcs adhere strictly to the Code of Iron, which forbids breaking sworn oaths or striking an unarmed foe.
+
+12. The Sunspire Heartland
+
+Stretching across the center of Aethelgard, the Sunspire Heartland is the agricultural breadbasket of the continent, characterized by golden wheat fields, river barges, and bastioned trade hubs. Its high stone walls and garrisoned watchtowers protect vital supply lines connecting the Cinderpeak mines to the harbors of the Shattered Coast.
+
+13. The Whispering Weald
+
+Blanketed in perpetual silver fog and illuminated by glowing flora, the Whispering Weald is a dense woodland where magnetic anomalies disrupt standard compasses. Travelers must rely on High Elven path-markers or resonance-attuned lanterns to navigate safely past territorial forest spirits and ancient root-labyrinths.
+
+14. The Cinderpeak Mountains
+
+The Cinderpeak Mountains form a towering volcanic spine along northern Aethelgard, marked by ash-choked passes, obsidian cliffs, and rich veins of Starlight Iron. Only heavily equipped expeditions and Dwarven tunnel-caravans can survive the sudden sulfur vents, rockslides, and magma-born beasts roaming the upper peaks.
+
+15. The Shattered Coast
+
+Along the eastern edge of Aethelgard lies the Shattered Coast, a maze of jagged sea-stacks, hidden coves, and fortified island ports governed by Merchant Syndicate naval charters. Swift galleons navigate treacherous coral reefs and sudden squalls while fending off corsair fleets and deep-sea leviathans.
+
+16. The Ashlands
+
+Once a fertile province before the ancient cataclysm, the Ashlands are now a scarred, storm-lashed wasteland of glassed earth, black lightning, and necrotic fissures. Tear-Gates appear most frequently in this corrupted region, drawing out mutated horrors and heavily armed expeditions of the Obsidian Concordat.
+
+17. Origins of the Aether-Bound
+
+The Aether-Bound are exceedingly rare individuals born with or awakened to a dormant harmonic mark that allows them to touch raw rift energy without being torn apart. Throughout Eldoria's recorded history, fewer than a dozen Aether-Bound have emerged, each appearing during eras when planar instability threatened to fracture the continent.
+
+18. Mechanics of Tear-Gates
+
+Tear-Gates are unstable spatial fractures that rip open across Aethelgard, leaking raw arcane static that warps local terrain and drives nearby wildlife into a frenzy. To close a Tear-Gate, the Aether-Bound must defeat the rift's guardian anchors and channel Resonance energy to stitch the dimensional seam shut before it expands into a permanent dead-zone.
+
+19. The Obsidian Concordat
+
+Operating from hidden subterranean sanctums and Ashlands fortresses, the Obsidian Concordat is a fanatical cult composed of rogue mages, disgraced nobles, and corrupted zealots. Their ultimate ritual requires harvesting vast quantities of unstable rift energy from open Tear-Gates to shatter the ancient seals binding a banished primordial deity.
+
+20. The Banished Primordial Deity
+
+Long before the rise of modern city-states, an ancient primordial entity nearly consumed Aethelgard in endless planar storms before being sealed beyond the veil by the combined sacrifices of early mortal and elven champions. Modern scholars fear that even a partial awakening of this deity would trigger irreversible earthquakes, permanent eclipse storms, and the collapse of the Law of Resonance.
+
+21. Exchange Rates and Minting Standards
+
+In standard commerce across Aethelgard, one hundred Bronze Bits equal one Silver Crown, and one hundred Silver Crowns equal one Gold Sovereign, with each coin stamped by Merchant Syndicate assayers to prevent counterfeiting. Ordinary rations, tavern rooms, and basic repairs are paid in Bronze Bits and Silver Crowns, while property deeds, mercenary contracts, and masterwork gear are priced in Gold Sovereigns.
+
+22. Aether Shards and Black-Market Trade
+
+Aether Shards are crystalline fragments of solidified magical energy harvested near sealed Tear-Gates or deep leyline caverns. Because the Arcane Conclave strictly restricts their circulation, Aether Shards serve as an unofficial high-value currency among spellcasters, illicit rune-forgers, and black-market brokers operating in hidden port alleys.
+
+23. The Law of Resonance
+
+Under the Law of Resonance, magic cannot be conjured out of thin air by willpower alone; every spell requires a physical runestone carved with precise geometric channels to vibrate at a matching elemental frequency. If a runestone is cracked or misaligned during combat, the channeled energy backfires, stunning the caster and temporarily draining their resonance stamina.
+
+24. Inscribed Runestones and Socketing
+
+Runestones are crafted from polished river-slate, quartz, or Starlight Iron and etched with glyphs representing Fire, Frost, Storm, or Earth. Warriors and mages socket these runestones directly into weapon hilts, shield bosses, and gauntlets, allowing instant switching between elemental enhancements mid-battle.
+
+25. Elemental Stances and Chain Reactions
+
+Combining elemental stances with weapon skills triggers devastating environmental chain reactions across the battlefield. Striking a Frost-chilled enemy with an Earth shatter-blow deals massive bonus armor damage, while unleashing Storm arcs across water-soaked ground or Fire blasts over oil slicks spreads area damage to grouped foes.
+
+26. Colossal Beasts and Armored Foes
+
+Aethelgard's wild frontiers and Tear-Gate zones are stalked by armored war-constructs, volcanic drakes, and colossal beasts whose thick hides resist ordinary steel strikes. Defeating these towering enemies requires using tactical rune-weaving to shatter their elemental armor plates before targeting exposed weak points with heavy weapon skills.
+
+27. The Iron Vanguard
+
+Headquartered in fortified garrison halls across the Sunspire Heartland and borderlands, the Iron Vanguard is a neutral mercenary guild that standardizes monster bounties, caravan escorts, and regional defense contracts. Raising reputation with the Iron Vanguard unlocks elite heavy armor schematics, veteran combat trainers, and access to high-risk monster hunts.
+
+28. The Arcane Conclave
+
+The Arcane Conclave operates out of marble observatories and secluded towers, enforcing strict treaties governing the inscription of high-tier runestones and the containment of forbidden magic. High standing with the Arcane Conclave grants players rare elemental glyphs, runestone-upgrading stations, and legal permits to carry Aether Shards inside walled cities.
+
+29. The Merchant Syndicate
+
+Controlling every major harbor on the Shattered Coast and the central banking vaults of the Sunspire Heartland, the Merchant Syndicate regulates maritime trade routes, import tariffs, and currency exchange. Players favored by the Merchant Syndicate receive discounted shop prices, expanded storage vaults, and fast-travel passage aboard Syndicate trade vessels.
+
+30. Faction Reputation and Territory Access
+
+Because political power in Aethelgard is decentralized, a player's reputation with the Iron Vanguard, Arcane Conclave, and Merchant Syndicate directly shapes daily survival. High standing opens restricted guild quarters and lowers vendor prices, whereas hostility results in steep tariff surcharges, bounty hunters on the roads, and barred entry at guarded city gates.
+
+31. Starlight Iron
+
+Starlight Iron is a rare, meteoric ore mined primarily from deep veins in the Cinderpeak Mountains and crater sites along the Ashlands border. When smelted in Dwarven workshops, Starlight Iron holds runic inscriptions twice as long as common steel, making it essential for forging high-tier weapons and enchanted plate armor.
+
+32. Elderwood Timber
+
+Harvested exclusively from fallen boughs and sanctioned groves within the Whispering Weald, Elderwood Timber is prized for its natural flexibility and resistance to arcane decay. Guild carpenters refine Elderwood Timber into reinforced siege shields, composite longbows, and runic staff shafts.
+
+33. Dragon’s Breath Herbs
+
+Dragon’s Breath Herbs are crimson-leaved medicinal plants that grow only near geothermal vents in the Cinderpeak Mountains and warm coastal cliffs. Alchemists distill these herbs into potent healing draughts, fire-resistance tonics, and stamina elixirs essential for surviving prolonged expeditions.
+
+34. Guild Workshops and Refining
+
+Raw materials gathered in the wild cannot be used directly for masterwork crafting until they are purified at specialized guild workshops. Refining Starlight Iron ingots, curing Elderwood Timber planks, and distilling Dragon’s Breath extracts requires paying modest workshop fees in Silver Crowns or earning guild sponsorship.
+
+35. Stronghold Upgrades and Defenses
+
+Players can invest refined resources and Gold Sovereigns into fortifying an operational stronghold that serves as a base against Tear-Gate incursions. Upgrading stone ramparts, runic artillery towers, alchemy labs, and armories unlocks passive resource generation, garrison patrols, and safer fast-travel anchors across Aethelgard.
+
+36. Travel and Caravan Routes
+
+Overland travel between Aethelgard's five regions relies on paved imperial highways in the Sunspire Heartland, guarded mountain passes in Cinderpeak, and coastal ferry routes along the Shattered Coast. Straying off established roads speeds up exploration but increases the risk of ambushes by bandits, rogue clans, and rift-warped creatures.
+
+37. Ancient Ruins of the Pre-Fracture Era
+
+Scattered across the Whispering Weald and beneath the sands of the Ashlands are monolithic stone ruins left behind by a lost civilization that mastered early runic architecture. Exploring these puzzle-locked vaults rewards players with lost glyph blueprints, ancient historical tablets, and concentrated Aether Shards.
+
+38. Day and Night Cycle in Aethelgard
+
+Aethelgard follows a dynamic day-and-night cycle that alters both visibility and creature behavior across all five regions. During daylight hours, trade roads are heavily patrolled and merchants open their stalls, while nightfall brings dense mists in the Whispering Weald, heightened Tear-Gate activity, and nocturnal predators.
+
+39. Weather and Environmental Hazards
+
+Each region of Aethelgard features distinct weather hazards that interact directly with combat stances and exploration gear. Blinding ash-storms in the Ashlands drain stamina without protective masks, freezing blizzards on Cinderpeak ridges boost Frost magic potency, and torrential squalls on the Shattered Coast amplify Storm spells.
+
+40. Bounty Boards and Mercenary Contracts
+
+Every major settlement features an Iron Vanguard bounty board listing local threats, missing patrol investigations, and Tear-Gate stabilization assignments. Completing contracts rewards Bronze Bits, Silver Crowns, or Gold Sovereigns alongside faction standing that unlocks higher-tier regional assignments.
+
+41. Alchemical Potions and Runic Oils
+
+Using refined Dragon’s Breath Herbs and mineral salts, alchemists brew restorative potions, elemental resistance draughts, and temporary weapon oils. Applying a Fire or Frost oil to a melee blade lets warriors trigger elemental chain reactions even when their primary runestone slot is dedicated to defensive glyphs.
+
+42. Relic Armor and Cultural Craftsmanship
+
+Each of Eldoria's four sentient races favors distinct armor designs suited to their homeland and fighting traditions. Mountain Dwarves craft heavy, rune-etched plate resistant to physical crushing; High Elves weave lightweight arcane silk-mail that boosts resonance recovery; Humans forge balanced cavalry brigandine; and Ironhide Orcs reinforce layered hide and iron plates built for relentless frontline momentum.
+
+43. Black-Market Smugglers and Hidden Ports
+
+In the fog-shrouded coves of the Shattered Coast and the under-districts of large trade cities, independent smugglers operate outside Merchant Syndicate tariffs and Arcane Conclave bans. Trading Aether Shards with black-market brokers grants access to prohibited runestones, unlogged maps of Tear-Gates, and rare foreign curiosities.
+
+44. Diplomatic Alliances and Peace Councils
+
+A central challenge of the Aether-Bound's journey is mediating historic rivalries among Humans, High Elves, Mountain Dwarves, and Ironhide Orcs so they will commit troops against the Obsidian Concordat. Securing each faction's alliance requires resolving regional crises, honoring local traditions, and proving that the Tear-Gate threat endangers all of Eldoria equally.
